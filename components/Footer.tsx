@@ -1,7 +1,7 @@
 import React from 'react';
 import logo from '../assets/logo.png';
 import StoreButtons from './StoreButtons';
-import { PLAYER_COUNT, SHOP_URL } from '../config/links';
+import { CORPORATE_URL, PLAYER_COUNT, SHOP_URL } from '../config/links';
 import { SOCIALS } from '../lib/socials';
 import { scrollToSection } from '../lib/scroll';
 
@@ -48,6 +48,7 @@ const Footer: React.FC = () => {
           {/* Shop */}
           <FooterCol title="Shop">
             <FooterAnchor href={SHOP_URL} external>Visit 16Arena Shop</FooterAnchor>
+            <FooterAnchor href={CORPORATE_URL} external>16Arena Corporate</FooterAnchor>
             <FooterAnchor href="/refund-policy">Refund Policy</FooterAnchor>
             <FooterAnchor href="/return-policy">Return Policy</FooterAnchor>
             <FooterAnchor href="/shipping-policy">Shipping Policy</FooterAnchor>

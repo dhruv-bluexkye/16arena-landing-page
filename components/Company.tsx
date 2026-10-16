@@ -1,7 +1,7 @@
 import React, { useEffect, useState } from 'react';
 import { useScrollAnimation } from '../hooks/useScrollAnimation';
 import StoreButtons from './StoreButtons';
-import { APP_STORE_URL, PLAY_STORE_URL, SHOP_URL } from '../config/links';
+import { APP_STORE_URL, CORPORATE_URL, PLAY_STORE_URL, SHOP_URL } from '../config/links';
 import heroBg from '../assets/arena-hero-bg.jpg';
 import heroNinja from '../assets/hero-ninja.png';
 import logo16arena from '../assets/logo-16arena.png';
@@ -88,6 +88,19 @@ const PRODUCTS = [
     playStore: null,
     website: SHOP_URL,
     websiteLabel: 'shop.16arena.com',
+    note: 'Live now',
+  },
+  {
+    name: '16Arena Corporate',
+    suffix: 'Corporate',
+    logo: logo16arena,
+    accentText: 'text-primary-light',
+    accentHover: 'hover:bg-primary/60',
+    desc: 'Digital gifting for companies. Load a gifting balance, send it to your team by email, SMS or gift card packs, and everyone redeems it across 400+ brands with extra discounts of up to 50%.',
+    appStore: null,
+    playStore: null,
+    website: CORPORATE_URL,
+    websiteLabel: 'corporate.16arena.com',
     note: 'Live now',
   },
 ];

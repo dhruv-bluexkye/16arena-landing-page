@@ -27,6 +27,9 @@ export const SOCIAL_LINKS = {
 /** 16Arena Shop — live digital marketplace (separate subdomain). */
 export const SHOP_URL = 'https://shop.16arena.com/';
 
+/** 16Arena Corporate — digital gifting for companies (separate subdomain). */
+export const CORPORATE_URL = 'https://corporate.16arena.com/';
+
 export const SUPPORT_EMAIL = 'support@16arena.com';
 export const SUPPORT_PHONE = '+919409651908';
 
