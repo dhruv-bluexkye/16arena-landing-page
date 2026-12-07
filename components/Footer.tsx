@@ -5,8 +5,9 @@ import {
   CORPORATE_URL,
   PLAYER_COUNT,
   SHOP_BGMI_UC_URL,
+  SHOP_FREE_FIRE_URL,
+  SHOP_STEAM_WALLET_URL,
   SHOP_URL,
-  SHOP_VALORANT_URL,
 } from '../config/links';
 import { SOCIALS } from '../lib/socials';
 import { scrollToSection } from '../lib/scroll';
@@ -55,7 +56,8 @@ const Footer: React.FC = () => {
           <FooterCol title="Shop">
             <FooterAnchor href={SHOP_URL} external>Visit 16Arena Shop</FooterAnchor>
             <FooterAnchor href={SHOP_BGMI_UC_URL} external>Buy BGMI UC</FooterAnchor>
-            <FooterAnchor href={SHOP_VALORANT_URL} external>Buy Valorant Points</FooterAnchor>
+            <FooterAnchor href={SHOP_FREE_FIRE_URL} external>Buy Free Fire Diamonds</FooterAnchor>
+            <FooterAnchor href={SHOP_STEAM_WALLET_URL} external>Buy Steam Wallet Code</FooterAnchor>
             <FooterAnchor href={CORPORATE_URL} external>16Arena Corporate</FooterAnchor>
             <FooterAnchor href="/refund-policy">Refund Policy</FooterAnchor>
             <FooterAnchor href="/return-policy">Return Policy</FooterAnchor>

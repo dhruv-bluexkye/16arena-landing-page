@@ -6,8 +6,9 @@ import {
   CORPORATE_URL,
   PLAY_STORE_URL,
   SHOP_BGMI_UC_URL,
+  SHOP_FREE_FIRE_URL,
+  SHOP_STEAM_WALLET_URL,
   SHOP_URL,
-  SHOP_VALORANT_URL,
 } from '../config/links';
 import heroBg from '../assets/arena-hero-bg.jpg';
 import heroNinja from '../assets/hero-ninja.png';
@@ -101,7 +102,8 @@ const PRODUCTS = [
     note: 'Live now',
     deepLinks: [
       { href: SHOP_BGMI_UC_URL, label: 'Buy BGMI UC' },
-      { href: SHOP_VALORANT_URL, label: 'Buy Valorant Points' },
+      { href: SHOP_FREE_FIRE_URL, label: 'Buy Free Fire Diamonds' },
+      { href: SHOP_STEAM_WALLET_URL, label: 'Buy Steam Wallet Code' },
     ],
   },
   {

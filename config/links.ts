@@ -34,8 +34,10 @@ export const SHOP_URL = 'https://shop.16arena.com/';
  */
 export const SHOP_BGMI_UC_URL =
   'https://shop.16arena.com/gift-vouchers/gaming/bgmi-uc';
-export const SHOP_VALORANT_URL =
-  'https://shop.16arena.com/gift-vouchers/gaming/valorant';
+export const SHOP_FREE_FIRE_URL =
+  'https://shop.16arena.com/gift-vouchers/gaming/free-fire-diamonds';
+export const SHOP_STEAM_WALLET_URL =
+  'https://shop.16arena.com/gift-vouchers/gaming/steam-wallet';
 
 /** 16Arena Corporate — digital gifting for companies (separate subdomain). */
 export const CORPORATE_URL = 'https://corporate.16arena.com/';
