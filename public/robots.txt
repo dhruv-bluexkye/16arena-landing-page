@@ -1,4 +1,7 @@
 User-agent: *
 Allow: /
 
+# Keep Googlebot / Bingbot unrestricted. AI crawlers are allowed so the shop
+# and brand can be cited; change here only with an explicit policy decision.
+
 Sitemap: https://16arena.com/sitemap.xml

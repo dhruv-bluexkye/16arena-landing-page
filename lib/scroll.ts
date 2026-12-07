@@ -14,8 +14,11 @@ export const scrollToSection = (id: string) => {
 
   if (getRoute() !== '') {
     // On a subpage — go home, then scroll once the home view mounts.
+    // 160ms was too tight under React 19; wait for a frame + paint.
     pushPath('/');
-    setTimeout(doScroll, 160);
+    requestAnimationFrame(() => {
+      setTimeout(doScroll, 320);
+    });
   } else {
     doScroll();
   }

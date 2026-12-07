@@ -27,6 +27,16 @@ export const SOCIAL_LINKS = {
 /** 16Arena Shop — live digital marketplace (separate subdomain). */
 export const SHOP_URL = 'https://shop.16arena.com/';
 
+/**
+ * Topical deep links into the shop catalogue.
+ * Used for SEO equity from 16arena.com → high-intent product pages
+ * (homepage Shop links alone are not enough).
+ */
+export const SHOP_BGMI_UC_URL =
+  'https://shop.16arena.com/gift-vouchers/gaming/bgmi-uc';
+export const SHOP_VALORANT_URL =
+  'https://shop.16arena.com/gift-vouchers/gaming/valorant';
+
 /** 16Arena Corporate — digital gifting for companies (separate subdomain). */
 export const CORPORATE_URL = 'https://corporate.16arena.com/';
 

@@ -1,7 +1,14 @@
 import React, { useEffect, useState } from 'react';
 import { useScrollAnimation } from '../hooks/useScrollAnimation';
 import StoreButtons from './StoreButtons';
-import { APP_STORE_URL, CORPORATE_URL, PLAY_STORE_URL, SHOP_URL } from '../config/links';
+import {
+  APP_STORE_URL,
+  CORPORATE_URL,
+  PLAY_STORE_URL,
+  SHOP_BGMI_UC_URL,
+  SHOP_URL,
+  SHOP_VALORANT_URL,
+} from '../config/links';
 import heroBg from '../assets/arena-hero-bg.jpg';
 import heroNinja from '../assets/hero-ninja.png';
 import logo16arena from '../assets/logo-16arena.png';
@@ -50,6 +57,7 @@ const PRODUCTS = [
     website: null as string | null,
     websiteLabel: null as string | null,
     note: null as string | null,
+    deepLinks: [] as { href: string; label: string }[],
   },
   {
     name: '16Score',
@@ -63,6 +71,7 @@ const PRODUCTS = [
     website: null,
     websiteLabel: null,
     note: null,
+    deepLinks: [],
   },
   {
     name: '16TMS',
@@ -76,6 +85,7 @@ const PRODUCTS = [
     website: 'https://www.16tms.com/',
     websiteLabel: '16tms.com',
     note: null,
+    deepLinks: [],
   },
   {
     name: '16Arena Shop',
@@ -89,6 +99,10 @@ const PRODUCTS = [
     website: SHOP_URL,
     websiteLabel: 'shop.16arena.com',
     note: 'Live now',
+    deepLinks: [
+      { href: SHOP_BGMI_UC_URL, label: 'Buy BGMI UC' },
+      { href: SHOP_VALORANT_URL, label: 'Buy Valorant Points' },
+    ],
   },
   {
     name: '16Arena Corporate',
@@ -102,6 +116,7 @@ const PRODUCTS = [
     website: CORPORATE_URL,
     websiteLabel: 'corporate.16arena.com',
     note: 'Live now',
+    deepLinks: [],
   },
 ];
 
@@ -199,7 +214,7 @@ const Company: React.FC = () => {
 
                     <p className="text-gray-400 text-sm sm:text-[15px] leading-relaxed mb-6">{p.desc}</p>
 
-                    <div className="mt-auto pt-5 border-t border-white/5">
+                    <div className="mt-auto pt-5 border-t border-white/5 space-y-3">
                       {p.appStore && p.playStore ? (
                         <StoreButtons size="sm" appStoreUrl={p.appStore} playStoreUrl={p.playStore} label={p.name} />
                       ) : p.website ? (
@@ -217,6 +232,21 @@ const Company: React.FC = () => {
                           <span className="material-symbols-outlined text-base">schedule</span>
                           Coming soon
                         </span>
+                      )}
+                      {p.deepLinks.length > 0 && (
+                        <div className="flex flex-wrap gap-x-4 gap-y-2">
+                          {p.deepLinks.map((link) => (
+                            <a
+                              key={link.href}
+                              href={link.href}
+                              target="_blank"
+                              rel="noopener noreferrer"
+                              className="text-sm text-gray-400 hover:text-primary transition-colors"
+                            >
+                              {link.label}
+                            </a>
+                          ))}
+                        </div>
                       )}
                     </div>
                   </div>
